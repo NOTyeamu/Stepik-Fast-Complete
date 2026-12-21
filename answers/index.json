@@ -1,4 +1,9 @@
 {
+ "l1257766_s3": {
+  "file": "l1257766_s3.json",
+  "ext": "json",
+  "kind": "choice"
+ },
  "l1755857_s1": {
   "file": "l1755857_s1.cs",
   "ext": "cs",
