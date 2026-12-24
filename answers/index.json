@@ -714,6 +714,16 @@
   "ext": "json",
   "kind": "choice"
  },
+ "l1808487_s2": {
+  "file": "l1808487_s2.json",
+  "ext": "json",
+  "kind": "choice"
+ },
+ "l1808487_s3": {
+  "file": "l1808487_s3.json",
+  "ext": "json",
+  "kind": "choice"
+ },
  "l1812979_s1": {
   "file": "l1812979_s1.cs",
   "ext": "cs",
