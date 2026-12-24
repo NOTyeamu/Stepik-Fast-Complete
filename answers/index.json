@@ -754,6 +754,16 @@
   "ext": "json",
   "kind": "choice"
  },
+ "l1808451_s3": {
+  "file": "l1808451_s3.json",
+  "ext": "json",
+  "kind": "choice"
+ },
+ "l1808451_s7": {
+  "file": "l1808451_s7.json",
+  "ext": "json",
+  "kind": "choice"
+ },
  "l1808487_s13": {
   "file": "l1808487_s13.py",
   "ext": "py",
