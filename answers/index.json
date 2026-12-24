@@ -919,6 +919,11 @@
   "ext": "py",
   "kind": "code"
  },
+ "l1812985_s1": {
+  "file": "l1812985_s1.json",
+  "ext": "json",
+  "kind": "choice"
+ },
  "l1812985_s11": {
   "file": "l1812985_s11.py",
   "ext": "py",
