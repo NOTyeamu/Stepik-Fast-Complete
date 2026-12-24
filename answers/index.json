@@ -714,6 +714,11 @@
   "ext": "json",
   "kind": "choice"
  },
+ "l1808487_s7": {
+  "file": "l1808487_s7.py",
+  "ext": "py",
+  "kind": "code"
+ },
  "l1812979_s1": {
   "file": "l1812979_s1.cs",
   "ext": "cs",
