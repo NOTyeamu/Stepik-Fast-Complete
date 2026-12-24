@@ -754,6 +754,16 @@
   "ext": "json",
   "kind": "choice"
  },
+ "l1808450_s14": {
+  "file": "l1808450_s14.json",
+  "ext": "json",
+  "kind": "choice"
+ },
+ "l1808450_s15": {
+  "file": "l1808450_s15.json",
+  "ext": "json",
+  "kind": "choice"
+ },
  "l1808450_s3": {
   "file": "l1808450_s3.json",
   "ext": "json",
