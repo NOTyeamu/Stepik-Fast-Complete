@@ -674,6 +674,11 @@
   "ext": "cs",
   "kind": "code"
  },
+ "l1808448_s11": {
+  "file": "l1808448_s11.py",
+  "ext": "py",
+  "kind": "code"
+ },
  "l1808448_s3": {
   "file": "l1808448_s3.json",
   "ext": "json",
@@ -686,6 +691,11 @@
  },
  "l1808448_s7": {
   "file": "l1808448_s7.json",
+  "ext": "json",
+  "kind": "choice"
+ },
+ "l1808448_s9": {
+  "file": "l1808448_s9.json",
   "ext": "json",
   "kind": "choice"
  },
