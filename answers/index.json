@@ -744,6 +744,11 @@
   "ext": "py",
   "kind": "code"
  },
+ "l1808450_s10": {
+  "file": "l1808450_s10.json",
+  "ext": "json",
+  "kind": "choice"
+ },
  "l1808450_s3": {
   "file": "l1808450_s3.json",
   "ext": "json",
