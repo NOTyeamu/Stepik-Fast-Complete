@@ -749,6 +749,11 @@
   "ext": "json",
   "kind": "choice"
  },
+ "l1808450_s11": {
+  "file": "l1808450_s11.json",
+  "ext": "json",
+  "kind": "choice"
+ },
  "l1808450_s3": {
   "file": "l1808450_s3.json",
   "ext": "json",
