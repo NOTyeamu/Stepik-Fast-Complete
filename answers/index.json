@@ -9,6 +9,11 @@
   "ext": "json",
   "kind": "choice"
  },
+ "l1257767_s5": {
+  "file": "l1257767_s5.json",
+  "ext": "json",
+  "kind": "choice"
+ },
  "l1755857_s1": {
   "file": "l1755857_s1.cs",
   "ext": "cs",
