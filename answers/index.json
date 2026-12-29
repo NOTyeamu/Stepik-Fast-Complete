@@ -39,6 +39,11 @@
   "ext": "json",
   "kind": "choice"
  },
+ "l1257823_s15": {
+  "file": "l1257823_s15.json",
+  "ext": "json",
+  "kind": "choice"
+ },
  "l1755857_s1": {
   "file": "l1755857_s1.cs",
   "ext": "cs",
