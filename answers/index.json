@@ -29,6 +29,11 @@
   "ext": "json",
   "kind": "choice"
  },
+ "l1257822_s10": {
+  "file": "l1257822_s10.json",
+  "ext": "json",
+  "kind": "choice"
+ },
  "l1257822_s5": {
   "file": "l1257822_s5.json",
   "ext": "json",
