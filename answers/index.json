@@ -4,6 +4,11 @@
   "ext": "json",
   "kind": "choice"
  },
+ "l1257767_s13": {
+  "file": "l1257767_s13.json",
+  "ext": "json",
+  "kind": "choice"
+ },
  "l1257767_s3": {
   "file": "l1257767_s3.json",
   "ext": "json",
